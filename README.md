@@ -87,10 +87,13 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://advancedmetalresearch.com/)
+- [Documentation](https://advancedmetalresearch.com/docs/)
+- [Getting started](https://advancedmetalresearch.com/docs/get-started/quickstart)
+- [API reference](https://advancedmetalresearch.com/docs/apis/rt-control-http)
 
 ## API Evangelist rating
 
-**Kin Score 3.3** — minimal · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 3.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -130,6 +133,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
