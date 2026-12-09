@@ -72,9 +72,40 @@ Advanced Metal Research is a Y Combinator (Spring 2026) company based in Los Ang
 
 Everything profiled for Advanced Metal Research is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/advanced-metal-research/](https://apis.io/providers/advanced-metal-research/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Advanced Metal Research apis API](https://apis.io/apis/advanced-metal-research/apis-api/) — Advanced Metal Research apis API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own…
+- [Advanced Metal Research reference API](https://apis.io/apis/advanced-metal-research/reference-api/) — Advanced Metal Research reference API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [PostApiOfflineProgrammingV1DenseExecutionJogActionRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-jog-action-request/)
+- [PostApiOfflineProgrammingV1DenseExecutionLoadRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-load-request/)
+- [PostApiOfflineProgrammingV1DenseExecutionMoveRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-move-request/)
+- [PostApiOfflineProgrammingV1SeamRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-seam-request/)
+- [PostApiOfflineProgrammingV1SeamResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-seam-response/)
+- [PostApiOfflineProgrammingV1WeldPlanExportRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-weld-plan-export-request/)
+- [PostApiOfflineProgrammingV1WeldPlanRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-weld-plan-request/)
+- [PostDenseExecutionMoveRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-dense-execution-move-request/)
+- [PostV1ProgramRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-v1-program-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Advanced Metal Research Context](https://apis.io/jsonld/advanced-metal-research/advanced-metal-research-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Advanced Metal Research API Rules](https://apis.io/rules/advanced-metal-research/advanced-metal-research-rules/)
 
 #### Security (1)
 
