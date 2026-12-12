@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Advanced Metal Research is a Y Combinator (Spring 2026) company based in Los Angeles building machine intelligence for American welding. The company develops American-made robotic welding cells that pair computer vision with real-time seam tracking and post-weld inspection, turning welding from a scarce manual craft into a closed-loop manufacturing system that learns from every weld as it happens. Founded in 2025 by Julian Fried, Stephen Lin, and Angus Muffatti, it targets the projected shortage of skilled welding professionals across US industrial manufacturing. The company is early-stage and hardware-focused; it does not currently publish a public developer API, SDKs, or API documentation.
+Advanced Metal Research (AMR) is an open‑source, AI‑native industrial robotics company headquartered in Hawthorne, California. Founded in 2025 by Julian Fried, Stephen Lin, and Angus Muffatti, AMR builds fully machined, American‑made robotic welding cells that combine computer‑vision, real‑time seam tracking, and post‑weld inspection. Their platform turns welding from a scarce manual craft into a closed‑loop manufacturing system that continuously learns from each weld, enabling programmable operation via code, AI agents, or on‑device skills. AMR’s mission is to democratize advanced manufacturing by providing transparent, extensible hardware and software that can be customized for a wide range of industrial automation tasks beyond welding.
 
 **Areas:** Company · Robotics · Welding · Manufacturing · Computer Vision · Industrial Automation · Hardware · Machine Intelligence · Y Combinator
 
@@ -72,14 +72,46 @@ Advanced Metal Research is a Y Combinator (Spring 2026) company based in Los Ang
 
 Everything profiled for Advanced Metal Research is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/advanced-metal-research/](https://apis.io/providers/advanced-metal-research/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (28)
 
-- [Advanced Metal Research apis API](https://apis.io/apis/advanced-metal-research/apis-api/) — Advanced Metal Research apis API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own…
-- [Advanced Metal Research reference API](https://apis.io/apis/advanced-metal-research/reference-api/) — Advanced Metal Research reference API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's…
+- [Advanced Metal Research Authoring and planning API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-authoring-and-planning-api/) — The Authoring and planning API from Advanced Metal Research, for authoring and planning.
+- [Advanced Metal Research Cadquery API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-cadquery-api/) — The Cadquery API from Advanced Metal Research, for cadquery.
+- [Advanced Metal Research Capabilities API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-capabilities-api/) — The Capabilities API from Advanced Metal Research, for capabilities.
+- [Advanced Metal Research Cells and targets API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-cells-and-targets-api/) — The Cells and targets API from Advanced Metal Research, for cells and targets.
+- [Advanced Metal Research Connect API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-connect-api/) — The Connect API from Advanced Metal Research, for connect.
+- [Advanced Metal Research Control API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-control-api/) — The Control API from Advanced Metal Research, for control.
+- [Advanced Metal Research Dense Execution API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-dense-execution-api/) — The Dense Execution API from Advanced Metal Research, for dense execution.
+- [Advanced Metal Research Execute API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-execute-api/) — The Execute API from Advanced Metal Research, for execute.
+- [Advanced Metal Research Fetch a trajectory API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-fetch-a-trajectory-api/) — The Fetch a trajectory API from Advanced Metal Research, for fetch a trajectory.
+- [Advanced Metal Research Health API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-health-api/) — The Health API from Advanced Metal Research, for health.
+- [Advanced Metal Research Legacy and disabled routes API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-legacy-and-disabled-routes-api/) — The Legacy and disabled routes API from Advanced Metal Research, for legacy and disabled routes.
+- [Advanced Metal Research Local Simulator API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-local-simulator-api/) — The Local Simulator API from Advanced Metal Research, for local simulator.
+- [Advanced Metal Research Machine control API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-machine-control-api/) — The Machine control API from Advanced Metal Research, for machine control.
+- [Advanced Metal Research Observation API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-observation-api/) — The Observation API from Advanced Metal Research, for observation.
+- [Advanced Metal Research Offline Programming API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-offline-programming-api/) — The Offline Programming API from Advanced Metal Research, for offline programming.
+- [Advanced Metal Research Plan API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-plan-api/) — The Plan API from Advanced Metal Research, for plan.
+- [Advanced Metal Research Program API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-program-api/) — The Program API from Advanced Metal Research, for program.
+- [Advanced Metal Research Program catalog API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-program-catalog-api/) — The Program catalog API from Advanced Metal Research, for program catalog.
+- [Advanced Metal Research Programs API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-programs-api/) — The Programs API from Advanced Metal Research, for programs.
+- [Advanced Metal Research Progress API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-progress-api/) — The Progress API from Advanced Metal Research, for progress.
+- [Advanced Metal Research Robots API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-robots-api/) — The Robots API from Advanced Metal Research, for robots.
+- [Advanced Metal Research Routes at a glance API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-routes-at-a-glance-api/) — The Routes at a glance API from Advanced Metal Research, for routes at a glance.
+- [Advanced Metal Research Seam API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-seam-api/) — The Seam API from Advanced Metal Research, for seam.
+- [Advanced Metal Research Service API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-service-api/) — The Service API from Advanced Metal Research, for service.
+- [Advanced Metal Research Status API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-status-api/) — The Status API from Advanced Metal Research, for status.
+- [Advanced Metal Research Targets API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-targets-api/) — The Targets API from Advanced Metal Research, for targets.
+- [Advanced Metal Research Teleop API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-teleop-api/) — The Teleop API from Advanced Metal Research, for teleop.
+- [Advanced Metal Research Weld Plan API](https://apis.io/apis/advanced-metal-research/advanced-metal-research-weld-plan-api/) — The Weld Plan API from Advanced Metal Research, for weld plan.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Advanced Metal Research Agentic Access](https://apis.io/agentic-access/advanced-metal-research/advanced-metal-research-agentic-access/)
 
 #### JSON Schema (9)
 
@@ -107,10 +139,11 @@ Spectral rulesets for the provider's contracts.
 
 - [Advanced Metal Research API Rules](https://apis.io/rules/advanced-metal-research/advanced-metal-research-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Advanced Metal Research Authentication](https://apis.io/security/advanced-metal-research/advanced-metal-research-authentication/)
 - [Advanced Metal Research Domain Security](https://apis.io/security/advanced-metal-research/advanced-metal-research-domain-security/)
 
 ## Where to find this API
