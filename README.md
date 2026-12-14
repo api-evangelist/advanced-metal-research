@@ -113,10 +113,15 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Advanced Metal Research Agentic Access](https://apis.io/agentic-access/advanced-metal-research/advanced-metal-research-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (41)
 
 The data models the API reads and writes.
 
+- [Event](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-event/)
+- [GetCapabilitiesResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-get-capabilities-response/)
+- [GetHealthResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-get-health-response/)
+- [GetRobotsResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-get-robots-response/)
+- [GetTargetsResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-get-targets-response/)
 - [PostApiOfflineProgrammingV1DenseExecutionJogActionRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-jog-action-request/)
 - [PostApiOfflineProgrammingV1DenseExecutionLoadRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-load-request/)
 - [PostApiOfflineProgrammingV1DenseExecutionMoveRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-dense-execution-move-request/)
@@ -124,8 +129,20 @@ The data models the API reads and writes.
 - [PostApiOfflineProgrammingV1SeamResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-seam-response/)
 - [PostApiOfflineProgrammingV1WeldPlanExportRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-weld-plan-export-request/)
 - [PostApiOfflineProgrammingV1WeldPlanRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-api-offline-programming-v1-weld-plan-request/)
+- [PostCadqueryTopologyRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-cadquery-topology-request/)
 - [PostDenseExecutionMoveRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-dense-execution-move-request/)
+- [PostExecuteResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-execute-response/)
+- [PostLocalSimulatorJogIntentRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-local-simulator-jog-intent-request/)
+- [PostLocalSimulatorJogSetZeroRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-local-simulator-jog-set-zero-request/)
+- [PostLocalSimulatorJogStepRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-local-simulator-jog-step-request/)
+- [PostRobotsCaptureModelRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-robots-capture-model-request/)
+- [PostRobotsCaptureModelResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-robots-capture-model-response/)
+- [PostSeamRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-seam-request/)
+- [PostTargetsSelectRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-targets-select-request/)
+- [PostTargetsSelectResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-targets-select-response/)
+- [PostTeleopResponse](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-teleop-response/)
 - [PostV1ProgramRequest](https://apis.io/schemas/advanced-metal-research/advanced-metal-research-post-v1-program-request/)
+- …and 16 more published on APIs.io
 
 #### JSON-LD (1)
 
